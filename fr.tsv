@@ -17,7 +17,7 @@
 # Trailing "…" (U+2026) must be preserved. Placeholders {name}, {n}, {version}, {count}, {v},
 # {what}, {unit}, {real}, {e} must appear in translation.
 
-	Launcher	Lanceur
+	Launcher	Launcher
 	Craft App Suite	Craft App Suite
 	by {name}	par {name}
 	Open Source Tools for Creatives, Makers, and Builders	Des outils open source pour les créatifs, les makers et les bâtisseurs

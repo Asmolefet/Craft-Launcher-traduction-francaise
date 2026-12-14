@@ -1,6 +1,6 @@
 # Traduction française du lanceur Craft
 
-Ce dépôt contient un catalogue français mis à jour pour **ArtCraft Launcher 0.21.0**. Il complète 379 entrées du fichier `fr.tsv` officiel, dont les réglages, les versions de développement, les polices et les connexions MCP. Les noms des applications et des services restent inchangés.
+Ce dépôt contient un catalogue français mis à jour pour **ArtCraft Launcher 0.21.0**. Il améliore plus de 350 entrées du fichier `fr.tsv` officiel, dont les réglages, les versions de développement, les polices et les connexions MCP. Les noms des applications et des services restent inchangés.
 
 Le catalogue a été vérifié avec les 41 tests de traduction du projet. Il ne contient aucun binaire ni élément de marque. C'est une contribution indépendante basée sur [ArtCraft Launcher](https://github.com/storytold/craft-launcher) ; elle n'est pas une version officielle du logiciel.
 
